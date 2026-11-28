@@ -1,0 +1,81 @@
+MakerTally infographic — retained generation and revision prompts
+Prepared November 28, 2026. These prompts document the creation of the final infographic.
+
+
+======================================================================
+01-original-infographic.txt
+======================================================================
+
+Use case: infographic-diagram
+Create a polished, easy-to-understand overview infographic for makers who have never heard of the Candies & Clay sales-tracking app. Portrait format, high resolution, generous whitespace, large legible English text. Audience: small handmade businesses selling products such as candles, pottery, jewelry and crochet. This is an explanation of the project, not a claim of public availability.
+
+Design: use the actual project's light lavender background #f5f0fa, white rounded panels, purple #8d35c8, dark plum #20153e. Modern friendly sans serif typography similar to DM Sans headings and Inter body. Restrained flat editorial illustrations with subtle dimension: candles, a ceramic mug, earrings, a crochet item, and a phone. Clear visual hierarchy and extremely readable text. Avoid decorative clutter. Make the infographic feel welcoming and practical, not corporate. No fictitious logo. Brand shown as text.
+
+Layout: top brand and headline with short introduction and small handmade-product illustrations. Main body: four numbered steps connected by a fine purple path, each with a simple useful icon and the precise copy below. Show the two entry options as parallel mini-panels within step 1, merging into step 2. A compact example strip below the four steps. End with a useful short footer. All text fits fully within the image with generous margins. No fake screenshots or fabricated graphs. Use illustrations to explain the workflow, not unverified app interfaces.
+
+Text (verbatim; only this text should appear):
+"CANDIES & CLAY"
+"Your makes. Your sales. One clear picture."
+"A sales tracker for makers: record what you sold, keep details organized, and understand your sales."
+
+"1  Record a sale"
+"PHOTO"
+"Take or upload a product photo."
+"MANUAL"
+"Enter the product yourself. A photo is optional."
+
+"2  Check the details"
+"Review photo suggestions before saving."
+"Confirm the product, quantity, unit price, category, and sale date."
+"Unsure about a match or quantity? You decide what to include."
+
+"3  Save and stay organized"
+"Keep a record of each sale."
+"Find past sales by product name or category."
+"Update sale details when needed."
+
+"4  See what sells"
+"View revenue, units sold, and top products."
+"Explore sales by product and category."
+"Choose a period: today, week, month, year, or all time."
+
+"A simple example"
+"3 candles sold × $12 each = $36 in sales"
+"Record the sale → Find it in Items → See it in Insights"
+
+"Less guesswork. A clearer view of your business."
+"Track sales revenue • Revenue is not profit"
+
+Constraints: depict recording completed sales, not a checkout, payment processor, inventory management, expense tracker, profit calculator or online store. Do not claim automatic saving, perfect AI recognition, stock tracking, synchronization, custom category creation, public launch or availability. Product illustrations should communicate broad maker relevance without suggesting the app has already been generalized beyond this project. No QR codes, URLs, watermarks or extra text.
+
+
+======================================================================
+02-planning-purpose.txt
+======================================================================
+
+Tool: built-in image generation, edit mode.
+Edit this original Candies & Clay infographic. Change ONLY the introductory paragraph below the main headline to this exact text: "A sales tracker for makers: record what you sold and keep details organized. Get a clear overview of your sales to help plan what to make and sell next." Fit this copy neatly within the existing introductory text area on the upper left, using the existing font, dark plum color, readable size and line spacing. Preserve the full original footer: "Less guesswork. A clearer view of your business." and "Track sales revenue • Revenue is not profit". Preserve every other word, illustration, panel, arrow, layout, color and image dimension. No other changes.
+
+
+======================================================================
+03-footer-revision.txt
+======================================================================
+
+Tool: built-in image generation, edit mode.
+Edit this infographic with one precise change: remove the entire small bottom line "Track sales revenue • Revenue is not profit" from the purple footer banner, filling its former area seamlessly with the same purple background. Keep the larger closing message "Less guesswork. A clearer view of your business." exactly as it is. Preserve all other text, including the introduction about planning what to make and sell next, illustrations, layout, colors, dimensions, and banner shape. No other changes.
+
+
+======================================================================
+04-MakerTally-branding.txt
+======================================================================
+
+Tool: built-in image generation, edit mode.
+Edit the provided MakerTally infographic with one addition: restore the exact slogan "Less guesswork. A clearer view of your business." at the very bottom, immediately above the existing MakerTally footer branding. Keep the footer name "MakerTally", italic tagline "Sales tracking for small businesses.", and attribution "Created by the maker behind Candies & Clay." unchanged and fully readable. Increase the overall canvas height and footer height as needed to accommodate the slogan in bold white type as the first line of the purple rounded footer, with ample padding and a clear gap before the MakerTally name below it. Do not squeeze or shrink the existing content. Preserve all other text and illustrations exactly, including MakerTally at top, the planning introduction, the four numbered cards, and candle example. Keep the original purple and lavender style and width. No AI wording and no revenue disclaimer. The final footer contains four elements in this order: slogan, MakerTally name, tagline, creator credit. Make all text clear, correctly spelled, and unclipped.
+
+
+======================================================================
+05-restored-slogan.txt
+======================================================================
+
+Tool: built-in image generation, edit mode.
+Edit the provided MakerTally infographic with one addition: restore the exact slogan "Less guesswork. A clearer view of your business." at the very bottom, immediately above the existing MakerTally footer branding. Keep the footer name "MakerTally", italic tagline "Sales tracking for small businesses.", and attribution "Created by the maker behind Candies & Clay." unchanged and fully readable. Increase the overall canvas height and footer height as needed to accommodate the slogan in bold white type as the first line of the purple rounded footer, with ample padding and a clear gap before the MakerTally name below it. Do not squeeze or shrink the existing content. Preserve all other text and illustrations exactly, including MakerTally at top, the planning introduction, the four numbered cards, and candle example. Keep the original purple and lavender style and width. No AI wording and no revenue disclaimer. The final footer contains four elements in this order: slogan, MakerTally name, tagline, creator credit. Make all text clear, correctly spelled, and unclipped.

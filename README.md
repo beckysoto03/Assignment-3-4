@@ -12,6 +12,7 @@ MakerTally is a sales-tracking project created by the maker behind Candies & Cla
 | Interactive HTML overview | [HTML file](index.html) — download and open locally using the instructions below | Included |
 | Written version of the same core information | Open the **Text** tab inside the HTML overview | Included |
 | Infographic creation prompts | [Original prompt and retained revisions](infographic-prompts.txt) | Included |
+| Getting-started tutorial | [MakerTally tutorial](MakerTally-tutorial.html) — download and open locally | Included |
 | Documentary | To be added after completion and review | Pending |
 | Selected screenshots and supporting evidence | To be added and indexed after review; the HTML already contains its illustrative screenshots and GIFs | Pending |
 | Tool log | To be added | Pending |
@@ -27,6 +28,10 @@ Everything needed for the overview is embedded in that file. It works locally wi
 
 Choose **Text** or **Interactive** near the top to explore two presentations of the same core project information. Interactive is the initial view. It includes expandable workflow steps, a working sales calculator, and screenshots with optional saved GIF walkthroughs of Photo Matching and Insights. The examples can be enlarged, played, and stopped. This HTML is an assignment deliverable, not the app's source code or a live sales system.
 
+## Open the getting-started tutorial
+
+Download the repository ZIP, extract it, and open **MakerTally-tutorial.html** in your browser. This standalone guide includes eight numbered steps, expected outcomes, troubleshooting, authentic app screenshots, optional GIFs, and a silent three-minute video. All media is embedded. The video uses practice records and a saved matching result, as disclosed beside the player. The tutorial itself works offline; using the actual app requires the private access described in its prerequisites.
+
 ## About the examples
 
 The overview clearly separates current capabilities from future work. It was created around a handmade jewelry business; broader use with other kinds of products still needs to be explored and checked.
@@ -35,6 +40,6 @@ Screenshots and GIFs are selected saved project examples. Insights uses test sal
 
 ## Scope of this repository
 
-This repository excludes the app source code, API keys, private business records, catalog spreadsheets, raw reference photos, and personal recordings. Additional documentary or evidence files will be reviewed before publication. No app hosting or access to the owner's live data is provided.
+This repository excludes the app source code, API keys, private business records, catalog spreadsheets, raw reference photos, and original personal recordings. The tutorial contains only the approved silent app walkthrough with practice records. Additional documentary or evidence files will be reviewed before publication. No app hosting or access to the owner's live data is provided.
 
 Assignment collection started November 28, 2026. The pending sections above are not yet complete.

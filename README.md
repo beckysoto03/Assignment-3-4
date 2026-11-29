@@ -13,8 +13,9 @@ MakerTally is a sales-tracking project created by the maker behind Candies & Cla
 | Written version of the same core information | Open the **Text** tab inside the HTML overview | Included |
 | Infographic creation prompts | [Original prompt and retained revisions](infographic-prompts.txt) | Included |
 | Getting-started tutorial | [MakerTally tutorial](MakerTally-tutorial.html) — download and open locally | Included |
+| Part 4 — tests, evidence and changelog | [Download the complete Part 4 ZIP](MakerTally-part-4-evidence.zip) · [Read the changelog](Part-4-CHANGELOG.md) | Included |
 | Documentary | To be added after completion and review | Pending |
-| Selected screenshots and supporting evidence | To be added and indexed after review; the HTML already contains its illustrative screenshots and GIFs | Pending |
+| Selected testing screenshots and supporting evidence | Included in the Part 4 ZIP; further documentary evidence may be added separately | Included for testing |
 | Tool log | To be added | Pending |
 | Reflection, including the format comparison | To be completed and added | Pending |
 
@@ -31,6 +32,14 @@ Choose **Text** or **Interactive** near the top to explore two presentations of 
 ## Open the getting-started tutorial
 
 Download the repository ZIP, extract it, and open **MakerTally-tutorial.html** in your browser. This standalone guide includes eight numbered steps, expected outcomes, troubleshooting, authentic app screenshots, optional GIFs, and a silent three-minute video. All media is embedded. The video uses practice records and a saved matching result, as disclosed beside the player. The tutorial itself works offline; using the actual app requires the private access described in its prerequisites.
+
+## Open the Part 4 test report
+
+1. Select **[MakerTally-part-4-evidence.zip](MakerTally-part-4-evidence.zip)** and download the file using GitHub’s download control. Alternatively, use **Code → Download ZIP** for the whole repository, extract it, then find this inner Part 4 ZIP.
+2. Extract **MakerTally-part-4-evidence.zip**.
+3. Open **MakerTally-part-4/TEST-REPORT.html** in your browser. Keep the extracted folder together so its evidence and companion links work.
+
+The package includes the HTML and plain-text report, dated changelog, reusable maintenance prompt/workflow, evidence manifest and selected authentic screenshots/GIFs. Both primary workflows were tested on the actual iPhone 12 on November 29; owner assistance, live recognition, the incomplete reload check and other limits are disclosed. November 6 evidence is retained separately as historical support. Camera Scan Item was outside the AI-operated test setup. The new original recordings and private business screenshots are not included. **[Part-4-CHANGELOG.md](Part-4-CHANGELOG.md)** is also available here for direct reading.
 
 ## About the examples
 

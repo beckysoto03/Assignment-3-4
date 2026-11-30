@@ -1,5 +1,5 @@
 MakerTally infographic — retained generation and revision prompts
-Prepared November 28, 2026. These prompts document the creation of the final infographic.
+Prepared November 28, 2026. This collection preserves available tool instructions and an identified owner-request excerpt. Tool prompts were prepared by Codex from the owner's requests; this is not a complete verbatim conversation or an exhaustive tool-call history. Earlier wording is retained as historical evidence and is superseded by the final infographic.
 
 
 ======================================================================
@@ -66,11 +66,18 @@ Edit this infographic with one precise change: remove the entire small bottom li
 
 
 ======================================================================
-04-MakerTally-branding.txt
+04-MakerTally-branding — owner request from the project conversation
 ======================================================================
 
-Tool: built-in image generation, edit mode.
-Edit the provided MakerTally infographic with one addition: restore the exact slogan "Less guesswork. A clearer view of your business." at the very bottom, immediately above the existing MakerTally footer branding. Keep the footer name "MakerTally", italic tagline "Sales tracking for small businesses.", and attribution "Created by the maker behind Candies & Clay." unchanged and fully readable. Increase the overall canvas height and footer height as needed to accommodate the slogan in bold white type as the first line of the purple rounded footer, with ample padding and a clear gap before the MakerTally name below it. Do not squeeze or shrink the existing content. Preserve all other text and illustrations exactly, including MakerTally at top, the planning introduction, the four numbered cards, and candle example. Keep the original purple and lavender style and width. No AI wording and no revenue disclaimer. The final footer contains four elements in this order: slogan, MakerTally name, tagline, creator credit. Make all text clear, correctly spelled, and unclipped.
+Owner's request (excerpt, original wording):
+"so the app's name is not candies & clay, that is just the name of my business. Lets change the name to this and put part of the folowing at the very end of the document."
+
+Requested text:
+"MakerTally"
+"Sales tracking for small businesses."
+"Created by the maker behind Candies & Clay."
+
+Evidence note: This section records the owner's request, not a recovered image-generation tool prompt. The earlier collection incorrectly repeated the slogan-restoration prompt under this branding heading. Its distinct tool-call wording has not been recovered; no replacement tool prompt has been invented. The retained slogan-restoration prompt appears once in section 05 below.
 
 
 ======================================================================

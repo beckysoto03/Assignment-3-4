@@ -16,8 +16,8 @@ MakerTally is a sales-tracking project created by the maker behind Candies & Cla
 | Part 4 — tests, evidence and changelog | [Download the complete Part 4 ZIP](MakerTally-part-4-evidence.zip) · [Read the changelog](Part-4-CHANGELOG.md) | Included |
 | Documentary | To be added after completion and review | Pending |
 | Selected testing screenshots and supporting evidence | Included in the Part 4 ZIP; further documentary evidence may be added separately | Included for testing |
-| Tool log | To be added | Pending |
-| Reflection, including the format comparison | To be completed and added | Pending |
+| Tool log | [Tools, human judgment and sources/evidence](tool-log.md) | Included; video exploration to be completed |
+| Reflection, including the format comparison | [Final reflection — Word document](MakerTally-reflection.docx) | Included |
 
 ## Open the HTML overview
 
@@ -40,6 +40,12 @@ Download the repository ZIP, extract it, and open **MakerTally-tutorial.html** i
 3. Open **MakerTally-part-4/TEST-REPORT.html** in your browser. Keep the extracted folder together so its evidence and companion links work.
 
 The package includes the HTML and plain-text report, dated changelog, reusable maintenance prompt/workflow, evidence manifest and selected authentic screenshots/GIFs. Both primary workflows were tested on the actual iPhone 12 on November 29; owner assistance, live recognition, the incomplete reload check and other limits are disclosed. November 6 evidence is retained separately as historical support. Camera Scan Item was outside the AI-operated test setup. The new original recordings and private business screenshots are not included. **[Part-4-CHANGELOG.md](Part-4-CHANGELOG.md)** is also available here for direct reading.
+
+## Reflection and tool log
+
+Download **[MakerTally-reflection.docx](MakerTally-reflection.docx)** and open it in Word or another compatible reader. This is the owner's final saved reflection; draft versions are not included.
+
+**[tool-log.md](tool-log.md)** summarizes the completed HTML/browser, image-generation and actual-phone computer-use work, including human corrections, usefulness, limits and evidence links. Hyperframes and ElevenLabs are recorded as owner-reported exploration; their production results and sources will be completed with Part 3. The journal link supplies project context and identifies the November 29 phone-test entry; it is not presented as a journal record of every assignment activity. Notion access must be checked separately for the instructor.
 
 ## About the examples
 

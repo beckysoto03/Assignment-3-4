@@ -17,7 +17,7 @@ MakerTally is a sales-tracking project created by the maker behind Candies & Cla
 | Part 3 — MakerTally Sizzle | [Download the approved MP4](https://github.com/beckysoto03/Assignment-3-4/releases/download/sizzle-v13/MakerTally-final-13-approved.mp4) · [Complete editable delivery ZIP](https://github.com/beckysoto03/Assignment-3-4/releases/download/sizzle-v13/MakerTally-Sizzle-Professor-Delivery-v13.zip) | Included — approved production revision 13 |
 | Selected testing screenshots and supporting evidence | Included in the Part 4 ZIP; further documentary evidence may be added separately | Included for testing |
 | Tool log | [Tools, human judgment and sources/evidence](tool-log.md) | Included |
-| Reflection, including the format comparison | [Final reflection — Word document](MakerTally-reflection.docx) | Included |
+| Reflection, including the format comparison | [Final reflection — PDF](MakerTally-Reflection-Final.pdf) | Included |
 
 ## Open the HTML overview
 
@@ -50,7 +50,7 @@ The package includes the HTML and plain-text report, dated changelog, reusable m
 
 ## Reflection and tool log
 
-Download **[MakerTally-reflection.docx](MakerTally-reflection.docx)** and open it in Word or another compatible reader. This is the owner's final saved reflection; draft versions are not included.
+Download **[MakerTally-Reflection-Final.pdf](MakerTally-Reflection-Final.pdf)** and open it in a browser or PDF reader. This is the owner's approved final PDF reflection; draft versions are not included.
 
 **[tool-log.md](tool-log.md)** summarizes the completed HTML/browser, image-generation and actual-phone computer-use work, including human corrections, usefulness, limits and evidence links. The completed HyperFrames and ElevenLabs entries summarize the November 30–December 1 journal entry, the owner's version clarification and the approved delivery package. The journal link supplies project context and identifies the November 29 phone-test entry; it is not presented as a journal record of every assignment activity. Notion access must be checked separately for the instructor.
 

@@ -1,6 +1,6 @@
 # Assignment 3/4 — MakerTally
 
-**Status: in progress.** This repository is being assembled as the assignment's central handoff. It contains assignment materials only; the app's source code is not included.
+**Status: all four assignment deliverables included.** This repository is being assembled as the assignment's central handoff. It contains assignment materials only; the app's source code is not included.
 
 MakerTally is a sales-tracking project created by the maker behind Candies & Clay. The materials below explain its purpose, intended audience, current status, limitations, and next steps.
 
@@ -14,9 +14,9 @@ MakerTally is a sales-tracking project created by the maker behind Candies & Cla
 | Infographic creation prompts | [Original prompt and retained revisions](infographic-prompts.txt) | Included |
 | Getting-started tutorial | [MakerTally tutorial](MakerTally-tutorial.html) — download and open locally | Included |
 | Part 4 — tests, evidence and changelog | [Download the complete Part 4 ZIP](Part4-test-report-and-evidence.zip) · [Read the changelog](Part-4-CHANGELOG.md) | Included |
-| Documentary | To be added after completion and review | Pending |
+| Part 3 — MakerTally Sizzle | [Download the approved MP4](https://github.com/beckysoto03/Assignment-3-4/releases/download/sizzle-v13/MakerTally-final-13-approved.mp4) · [Complete editable delivery ZIP](https://github.com/beckysoto03/Assignment-3-4/releases/download/sizzle-v13/MakerTally-Sizzle-Professor-Delivery-v13.zip) | Included — approved production revision 13 |
 | Selected testing screenshots and supporting evidence | Included in the Part 4 ZIP; further documentary evidence may be added separately | Included for testing |
-| Tool log | [Tools, human judgment and sources/evidence](tool-log.md) | Included; video exploration to be completed |
+| Tool log | [Tools, human judgment and sources/evidence](tool-log.md) | Included |
 | Reflection, including the format comparison | [Final reflection — Word document](MakerTally-reflection.docx) | Included |
 
 ## Open the HTML overview
@@ -33,6 +33,13 @@ Choose **Text** or **Interactive** near the top to explore two presentations of 
 
 Download the repository ZIP, extract it, and open **MakerTally-tutorial.html** in your browser. This standalone guide includes eight numbered steps, expected outcomes, troubleshooting, authentic app screenshots, optional GIFs, and a silent three-minute video. All media is embedded. The video uses practice records and a saved matching result, as disclosed beside the player. The tutorial itself works offline; using the actual app requires the private access described in its prerequisites.
 
+## Open the Part 3 sizzle
+
+- **Watch:** [Download MakerTally-final-13-approved.mp4](https://github.com/beckysoto03/Assignment-3-4/releases/download/sizzle-v13/MakerTally-final-13-approved.mp4) and open it in a video player. The approved export is approximately 89.9 seconds, horizontal Full HD.
+- **Editable handoff:** [Download MakerTally-Sizzle-Professor-Delivery-v13.zip](https://github.com/beckysoto03/Assignment-3-4/releases/download/sizzle-v13/MakerTally-Sizzle-Professor-Delivery-v13.zip). It contains `01-Video/`, `02-Editable-HyperFrames/`, `03-Verification/` and the accompanying package files. Extract it to access the video and production project.
+- Both are attached to the **[Part 3 — MakerTally Sizzle v13 release](https://github.com/beckysoto03/Assignment-3-4/releases/tag/sizzle-v13)** in this same repository. The large film package is stored as a release attachment, so **Code → Download ZIP does not include it**. Use the named delivery ZIP above, rather than GitHub's automatically generated “Source code” archives.
+- Production revision 13 identifies the approved film cut, not an app release. HyperFrames CLI 0.9.72 was used with Codex; ElevenLabs supplied Lauren narration and Modern Electro Funk music. The owner's production decisions and revisions are summarized in the [tool log](tool-log.md). The approved video review occurred in the production chat; this handoff update did not re-edit or re-review it.
+
 ## Open the Part 4 test report
 
 1. Select **[Part4-test-report-and-evidence.zip](Part4-test-report-and-evidence.zip)** and download the file using GitHub’s download control. Alternatively, use **Code → Download ZIP** for the whole repository, extract it, then find this inner Part 4 ZIP.
@@ -45,7 +52,7 @@ The package includes the HTML and plain-text report, dated changelog, reusable m
 
 Download **[MakerTally-reflection.docx](MakerTally-reflection.docx)** and open it in Word or another compatible reader. This is the owner's final saved reflection; draft versions are not included.
 
-**[tool-log.md](tool-log.md)** summarizes the completed HTML/browser, image-generation and actual-phone computer-use work, including human corrections, usefulness, limits and evidence links. Hyperframes and ElevenLabs are recorded as owner-reported exploration; their production results and sources will be completed with Part 3. The journal link supplies project context and identifies the November 29 phone-test entry; it is not presented as a journal record of every assignment activity. Notion access must be checked separately for the instructor.
+**[tool-log.md](tool-log.md)** summarizes the completed HTML/browser, image-generation and actual-phone computer-use work, including human corrections, usefulness, limits and evidence links. The completed HyperFrames and ElevenLabs entries summarize the November 30–December 1 journal entry, the owner's version clarification and the approved delivery package. The journal link supplies project context and identifies the November 29 phone-test entry; it is not presented as a journal record of every assignment activity. Notion access must be checked separately for the instructor.
 
 ## About the examples
 
@@ -55,6 +62,7 @@ Screenshots and GIFs are selected saved project examples. Insights uses test sal
 
 ## Scope of this repository
 
-This repository excludes the app source code, API keys, private business records, catalog spreadsheets, raw reference photos, and original personal recordings. The tutorial contains only the approved silent app walkthrough with practice records. Additional documentary or evidence files will be reviewed before publication. No app hosting or access to the owner's live data is provided.
+This handoff excludes the app source code, API keys, private business datasets, catalog spreadsheets and unselected original recordings. The tutorial includes the approved silent practice walkthrough; the Part 3 release includes the owner's approved sizzle and its selected production footage, synthetic audio, editable film files and verification records. The editable film project is production source, not app source code. No app hosting or access to the owner's live data is provided.
 
-Assignment collection started November 28, 2026. The pending sections above are not yet complete.
+Assignment collection started November 28, 2026. All four deliverable sections are now linked. Instructor access to the separate Notion journal remains to be checked; the repository files and film-release downloads provide the main handoff.
+
